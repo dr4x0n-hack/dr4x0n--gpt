@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>dr4x0n GPT — Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg"></canvas>
+
+  <div class="container">
+    <header class="topbar">
+      <div class="logo-wrap">
+        <img src="logo.png" alt="dr4x0n logo" class="logo">
+        <div class="brand">
+          <div class="title">dr4x0n GPT</div>
+          <div class="subtitle">Hacker-style Chat</div>
+        </div>
+      </div>
+      <nav class="actions">
+        <button id="clearBtn" class="btn glass">Tozalash</button>
+        <button id="downloadBtn" class="btn neon">Suhbatni yuklab ol</button>
+      </nav>
+    </header>
+
+    <main id="chat" class="chat"></main>
+
+    <form id="form" class="composer" autocomplete="off">
+      <input id="input" class="input" placeholder="Xabar yozing..." />
+      <div class="controls">
+        <button type="submit" class="btn send">Yubor</button>
+      </div>
+    </form>
+
+    <footer class="footer">
+      <small>dr4x0n — faqat o'quv va qonuniy maqsadlar uchun</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
